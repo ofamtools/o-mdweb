@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 160" width="840" height="160" role="img" aria-label="o-mdweb">
+  <title>o-mdweb — Interactive Markdown, Mermaid, and local file web viewer for Go</title>
+  <rect x="2" y="2" width="836" height="156" rx="20" fill="#fdf7ec" stroke="#e3cfb0" stroke-width="1.5"/>
+  <circle cx="80" cy="80" r="72" fill="#ffb43a" opacity="0.10"/>
+  <g opacity="0.28">
+    <rect x="742" y="34" width="62" height="44" rx="8" fill="none" stroke="#c98834" stroke-width="1.3"/>
+    <rect x="752" y="46" width="24" height="4" rx="2" fill="#d97f1e"/>
+    <rect x="752" y="56" width="40" height="3" rx="1.5" fill="#c98834"/>
+    <rect x="752" y="64" width="32" height="3" rx="1.5" fill="#8f6338"/>
+  </g>
+  <rect x="28" y="28" width="104" height="104" rx="24" fill="#2a1a12" stroke="#4a352a" stroke-width="1.5"/>
+  <circle cx="80" cy="80" r="40" fill="#ffb43a" opacity="0.18"/>
+  <rect x="59" y="43" width="52" height="62" rx="10" fill="#3a251b" stroke="#7c563d" stroke-width="2"/>
+  <rect x="47" y="53" width="52" height="62" rx="10" fill="#22150f" stroke="#ffb43a" stroke-width="2.5"/>
+  <rect x="81" y="60" width="11" height="11" rx="3" fill="#ffc24d"/>
+  <rect x="55" y="62" width="20" height="4.5" rx="2.2" fill="#ffe3a0"/>
+  <rect x="55" y="76" width="36" height="4" rx="2" fill="#ffb43a"/>
+  <rect x="55" y="86" width="30" height="4" rx="2" fill="#c98e4c"/>
+  <rect x="55" y="96" width="22" height="4" rx="2" fill="#9c6c3e"/>
+  <rect x="156" y="34" width="218" height="22" rx="11" fill="#f5e7ce" stroke="#dfc397" stroke-width="1"/>
+  <circle cx="169" cy="45" r="3.5" fill="#d97f1e"/>
+  <text x="180" y="49" fill="#5e4128" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">github.com/ofamtools/o-mdweb</text>
+  <text x="156" y="97" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8"><tspan fill="#d97f1e">o-</tspan><tspan fill="#241a12">mdweb</tspan></text>
+  <text x="156" y="125" fill="#6b523d" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Interactive Markdown, Mermaid &amp; local file web viewer with auth and TLS</text>
+</svg>
